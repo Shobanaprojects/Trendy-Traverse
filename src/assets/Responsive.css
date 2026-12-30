@@ -1,0 +1,282 @@
+/* ==========================================
+   RESPONSIVE NAVBAR & LAYOUT BREAKPOINTS
+   ========================================== */
+
+/* Mobile & Tablet collapsed menu behavior (< 992px) */
+@media only screen and (max-width: 991.98px) {
+    .custom-collapse {
+        display: block;
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+                    opacity 0.26s ease,
+                    margin-top 0.26s ease;
+    }
+
+    .custom-collapse.show {
+        max-height: 520px;
+        opacity: 1;
+        margin-top: 12px;
+        padding-top: 10px;
+        border-top: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .landing-nav-list,
+    .app-nav-list {
+        width: 100%;
+        gap: 4px;
+        padding-bottom: 6px;
+    }
+
+    .nav-link-animated,
+    .btn-reset-nav {
+        width: 100%;
+        padding: 10px 12px !important;
+        border-radius: 8px;
+    }
+
+    .nav-link-animated::after {
+        display: none;
+    }
+
+    .landing-login-nav-btn {
+        width: 100%;
+        margin-top: 6px;
+    }
+
+    .hero-ring-outer,
+    .hero-ring-inner {
+        display: none;
+    }
+
+    .landing-hero-visual {
+        padding: 8px 0 0;
+    }
+
+    .hero-pills-wrap {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 16px;
+    }
+
+    .floating-pill {
+        position: static;
+    }
+}
+
+/* Desktop navbar (>= 992px) */
+@media only screen and (min-width: 992px) {
+    .custom-collapse {
+        display: flex !important;
+        flex-basis: auto;
+        align-items: center;
+        max-height: none;
+        opacity: 1;
+        overflow: visible;
+    }
+
+    .w-lg-auto {
+        width: auto !important;
+    }
+}
+
+/* Small mobile view (320px - 575px) */
+@media only screen and (max-width: 575.98px) {
+    .navbar .navbar-brand {
+        font-size: 1.22rem !important;
+    }
+
+    .brand-mini-logo {
+        width: 28px;
+        height: 28px;
+        padding: 3px;
+    }
+
+    .mobile-nav-actions .nav-icon-btn {
+        width: 34px;
+        height: 34px;
+    }
+
+    .custom-toggler {
+        padding: 5px 6px !important;
+    }
+
+    .login-section {
+        margin: 0 auto;
+        padding: 28px 20px;
+    }
+
+    .landing-hero {
+        padding: 40px 0 54px;
+    }
+
+    .landing-hero-title {
+        font-size: 31px;
+    }
+
+    .landing-stats {
+        gap: 16px !important;
+    }
+
+    .landing-stats h4 {
+        font-size: 22px;
+    }
+
+    .landing-floating-card {
+        width: 100%;
+        max-width: 310px;
+        margin: 0 auto;
+        padding: 28px 20px;
+    }
+
+    .landing-product-img-wrap img {
+        height: 140px;
+    }
+
+    .landing-promo-banner {
+        padding: 42px 20px;
+    }
+
+    .productsort-container {
+        padding: 12px 14px;
+    }
+
+    .search-bar-wrap {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .sortby-price {
+        width: 100%;
+    }
+
+    .productimg-container img,
+    .skeleton-product-img {
+        height: 145px;
+    }
+
+    .product-card-body {
+        padding: 10px !important;
+    }
+
+    .sm-f-12 {
+        font-size: 13px !important;
+    }
+
+    .product-card-price {
+        font-size: 15px;
+    }
+
+    .add-cart-btn {
+        padding: 5px 8px !important;
+    }
+
+    .cart-container {
+        margin: 12px 0;
+    }
+
+    .cartimg,
+    .cartimg img {
+        height: 150px;
+    }
+
+    .product-description {
+        font-size: 13px;
+    }
+
+    .item-total {
+        font-size: 14px;
+    }
+
+    .bag-total {
+        font-size: 17px;
+    }
+
+    .tt-toast {
+        left: 16px;
+        right: 16px;
+        bottom: 16px;
+        justify-content: center;
+    }
+}
+
+/* Large phones / Small tablets (576px - 767px) */
+@media only screen and (min-width: 576px) and (max-width: 767.98px) {
+    .navbar .navbar-brand {
+        font-size: 1.5rem !important;
+    }
+
+    .landing-hero-title {
+        font-size: 36px;
+    }
+
+    .search-bar-wrap {
+        flex: 1;
+        min-width: 180px;
+    }
+
+    .productimg-container img,
+    .skeleton-product-img {
+        height: 180px;
+    }
+}
+
+/* Tablet view (768px - 991px) */
+@media only screen and (min-width: 768px) and (max-width: 991.98px) {
+    .login-section {
+        margin: 0 auto;
+    }
+
+    .landing-hero-title {
+        font-size: 42px;
+    }
+
+    .toolbar-controls {
+        flex: 1;
+        justify-content: flex-end;
+    }
+
+    .search-bar-wrap {
+        width: 240px;
+        min-width: 190px;
+    }
+
+    .productimg-container img,
+    .skeleton-product-img {
+        height: 195px;
+    }
+}
+
+/* Compact laptop view (992px - 1199px) */
+@media only screen and (min-width: 992px) and (max-width: 1199.98px) {
+    .navbar .navbar-brand {
+        font-size: 1.55rem !important;
+    }
+
+    .nav-link-animated,
+    .btn-reset-nav {
+        padding: 8px 9px !important;
+        font-size: 14px;
+    }
+
+    .nav-actions-divider {
+        margin-left: 10px !important;
+        padding-left: 10px !important;
+    }
+
+    .pill-top {
+        right: -6px;
+    }
+
+    .pill-bottom {
+        left: -6px;
+    }
+
+    .pill-mid {
+        right: -14px;
+    }
+}
